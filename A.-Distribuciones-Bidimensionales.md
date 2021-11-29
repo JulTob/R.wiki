@@ -20,5 +20,17 @@ Caracterísitca B: Pelo
 
 Distribuciones Marginales:
 Ponderación independiente, las medidas de los bordes.
-# Distribuciones Bidim. Conjuntas
+
+
+## Distribuciones condicionadas
+N(A|Bj) : Distribución de A dado un Bj específico
+```
+N(Ojos| Pelo Rojo ):
+Azules  |    5   |   
+__________________
+Verdes  |    8   |   
+_________________
+Marrones|    7  
+         _________
+            20
 
