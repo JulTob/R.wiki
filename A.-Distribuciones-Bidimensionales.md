@@ -23,7 +23,7 @@ Ponderación independiente, las medidas de los bordes.
 
 
 ## Distribuciones condicionadas
-N(A|Bj) : Distribución de A dado un Bj específico
+N(A|Bj) : Distribución de A dado un Bj específico, fijado.
 ```
 N(Ojos| Pelo Rojo ):
 Azules  |    5   |   
@@ -39,3 +39,19 @@ Marrones|    7
 ## Representación gráfica
 Nube de puntos
 
+```R
+x <- c(3:9)
+y<-c(4:10)
+plot(x,y)
+```
+
+
+Ajuste lineal de minimos cuadrados
+```
+ajus<-lm(y~x)
+Coefficients:
+(Intercept)            x  
+          1            1  
+
+```
+intercept es el cruce en origen x=0 y x es la pendiente
