@@ -34,3 +34,8 @@ Marrones|    7
          _________
             20
 
+
+
+## Representación gráfica
+Nube de puntos
+
