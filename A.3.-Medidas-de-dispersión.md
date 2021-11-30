@@ -13,7 +13,7 @@ recorridoX <- xmax - xmin      [1] 12
 
 Unidades al cuadrado
 
-```R
+```Matlab
 s² = 
 
 k     ( xᵢ - E[x] )² nᵢ
@@ -30,7 +30,7 @@ i=1          n
 ```
 
 ## Cuasi Varianza
-```R
+```Matlab
 S² = 
 
 k     ( xᵢ - E[x] )² nᵢ
