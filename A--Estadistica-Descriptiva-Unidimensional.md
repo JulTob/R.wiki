@@ -33,3 +33,12 @@ Fi = suma(f1..fi)
 
 Fk = suma(f1.todo.fk) = 1
 
+
+#Tabla de frecuencia
+```Excel
+Modo i | ni | fi | Ni | Fi
+M1     | n1 | fi | Ni | Fi
+...
+Mk     | nk | fk | Nk | Fk
+         +n   +1   =n   =1
+```
