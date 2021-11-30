@@ -17,3 +17,9 @@ hist(datos)
   6 | 000
 
 ```
+
+# BoxPlot
+
+```R
+boxplot(datos, col=2)
+```
