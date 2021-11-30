@@ -24,3 +24,14 @@ Media(x) = a = Ea(x) = suma (xi) / n(x)
 Ordenación: Posición intermédia.
 O media de las dos posiciones intermédias.
 
+
+## Cuantiles
+
+Cuartil es dividir el set en 4 trozos
+
+Percentiles es dividir en 100
+
+
+
+# Moda 
+La variable conc mayor frecuencia
