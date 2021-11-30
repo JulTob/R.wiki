@@ -11,6 +11,39 @@ recorridoX <- xmax - xmin      [1] 12
 
 # Varianza
 
+Unidades al cuadrado
+
+```R
+s² = 
+
+k     ( xᵢ - E[x] )² nᵢ
+∑     _________________
+i=1          n
+
+= 
+
+k      xᵢ²nᵢ - E[x] ² nᵢ
+∑     _________________
+i=1          n
+
+
+```
+
+## Cuasi Varianza
+```R
+S² = 
+
+k     ( xᵢ - E[x] )² nᵢ
+∑     _________________
+i=1          n-1
+
+= 
+  n s²
+_______
+  n-1
+```
+
+
 # Desviación típica
 
 # Recorrido Intercuartílico
