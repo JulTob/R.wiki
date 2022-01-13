@@ -25,4 +25,7 @@ b0, b1 en la recta de regresión
 Minimizar error
 err[i] = yi - (b0+b1*x)
 Suma( (err[i])**2 )
+
+b0 = media(Y) - b1*media(X)
+b1 = media(XY) - media(X)*Media(Y) / var(x)**2
 ```
