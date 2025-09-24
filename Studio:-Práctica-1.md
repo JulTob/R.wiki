@@ -7,3 +7,12 @@ R Studio tiene esta pinta:
 
 
 # Importar tablas de datos
+
+- Izquierda:
+   + Consola de Comandos
+- Derecha
+   + Arriba:
+      * Environment
+         - Valores
+         - Variables
+         - Datos...
