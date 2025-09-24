@@ -16,3 +16,7 @@ R Studio tiene esta pinta:
          - Valores
          - Variables
          - Datos...
+
+
+
+El operador Pipe se selecciona con [Control] + [Shift] + [M]
