@@ -10,7 +10,7 @@
 
 
 
-#  📈 Chart of Univariate Descriptive_Stats
+#  📈 Chart of Univariate Descriptive Stats
 
 > “A single variable can whisper secrets if ye listen well enough.”
 
