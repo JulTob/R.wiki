@@ -54,3 +54,11 @@ Return of the Jedi      309.306  165.8
 ```R
 rowSums(my_matrix)
 ```
+
+
+# Bind Matrices
+You can add a column or multiple columns to a matrix with the cbind() function, which merges matrices and/or vectors together by column. For example:
+
+```R
+big_matrix <- cbind(matrix1, matrix2, vector1 ...)
+```
