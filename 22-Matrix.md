@@ -81,9 +81,14 @@ If you want to select all elements of a row or a column, no number is needed bef
 
 
 
-### 
-Functions:
+### Functions:
 - rowSum
 - colSum
 
 
+### Algebra
+Element Wise Multiplication and Division
+```R
+A * B
+A / B
+```
